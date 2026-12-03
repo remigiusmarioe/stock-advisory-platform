@@ -1,0 +1,40 @@
+
+spring:
+  application:
+    name: stock-advisory-platform
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/stock_advisory_db
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD:YOUR_DB_PASSWORD}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+
+  mail:
+    host: ${MAIL_HOST:smtp.gmail.com}
+    port: ${MAIL_PORT:587}
+    username: ${MAIL_USERNAME:}
+    password: ${MAIL_PASSWORD:}
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+server:
+  port: 8080
+
+jwt:
+  secret: ${JWT_SECRET:YOUR_JWT_SECRET}
+  expiration: 86400000
+
+alphavantage:
+  api-key: ${ALPHAVANTAGE_API_KEY:YOUR_API_KEY}

@@ -1,0 +1,30 @@
+
+# Backend - Java / Spring Boot
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+
+
+# Sensitive configuration
+**/application-local.properties
+**/application-secret.properties
+**/application.yaml
+**/application.yml
+**/.env
+**/.env.*
+!**/.env.example
+
+
+# Frontend - Angular
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+frontend/coverage/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
